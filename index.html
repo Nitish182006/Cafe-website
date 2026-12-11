@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Good coffee, warm company, and a little more time to slow down. Visit Little Rituals Coffee House."
+    />
+    <meta name="theme-color" content="#f7f4ed" />
+    <title>Little Rituals — Coffee, made a moment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="liquid-chrome.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Little Rituals home">
+        <span class="brand-mark" aria-hidden="true">lr.</span>
+        <span class="brand-name">little rituals<span>COFFEE HOUSE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Find us</a>
+      </nav>
+      <a class="header-cta" href="#visit">Come on in <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEIGHBORHOOD COFFEE HOUSE</p>
+          <h1 id="hero-title">Make room<br />for <em>a little</em><br />wonder.</h1>
+          <p class="hero-description">
+            Thoughtfully poured coffee, something lovely to eat, and a place to stay awhile.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu">Explore the menu <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#story">A little about us <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-stars" aria-hidden="true">★★★★★</span>
+            <span>Small-batch coffee, big-hearted days</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="chrome-backdrop" data-liquid-chrome aria-hidden="true">
+            <canvas class="chrome-canvas"></canvas>
+          </div>
+          <div class="hero-image-wrap">
+            <img
+              class="hero-image"
+              src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1400&amp;q=85"
+              alt="A freshly poured cup of coffee on a cozy café table"
+            />
+          </div>
+          <div class="image-sticker" aria-label="Good things take time">
+            <span class="sticker-top">GOOD THINGS</span>
+            <span class="sticker-center" aria-hidden="true">✳</span>
+            <span class="sticker-bottom">TAKE TIME</span>
+          </div>
+          <span class="hero-caption">A softer start to your day.</span>
+        </div>
+        <div class="hero-scribble" aria-hidden="true">slow down &amp; sip</div>
+      </section>
+
+      <section class="ticker" aria-label="Our philosophy">
+        <div class="ticker-track">
+          <span>GOOD COFFEE</span><i aria-hidden="true">✳</i><span>GOOD COMPANY</span><i aria-hidden="true">✳</i>
+          <span>NO RUSH</span><i aria-hidden="true">✳</i><span>GOOD COFFEE</span><i aria-hidden="true">✳</i>
+          <span>GOOD COMPANY</span><i aria-hidden="true">✳</i><span>NO RUSH</span><i aria-hidden="true">✳</i>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> A FEW HOUSE FAVORITES</p>
+            <h2 id="menu-title">Made with care.<br /><em>Remembered fondly.</em></h2>
+          </div>
+          <p class="section-intro">
+            Good things, made from scratch and served with a little extra love. Here are a few reasons to linger.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card menu-card-featured">
+            <div class="menu-photo photo-latte" role="img" aria-label="Latte art in a ceramic cup"></div>
+            <div class="menu-card-info">
+              <div><h3>The Sunday Slowdown</h3><p>Honey oat latte · cinnamon · a deep breath</p></div>
+              <span class="menu-price">₹6</span>
+            </div>
+            <span class="card-number">01</span>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-pastry" role="img" aria-label="Freshly baked croissant"></div>
+            <div class="menu-card-info">
+              <div><h3>Butter, Please</h3><p>Flaky, golden, baked fresh every morning</p></div>
+              <span class="menu-price">₹5</span>
+            </div>
+            <span class="card-number">02</span>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-filter" role="img" aria-label="Pour-over coffee being prepared"></div>
+            <div class="menu-card-info">
+              <div><h3>The Daily Pour</h3><p>Single-origin, slow-brewed, always changing</p></div>
+              <span class="menu-price">₹5</span>
+            </div>
+            <span class="card-number">03</span>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-matcha" role="img" aria-label="A cup of creamy matcha"></div>
+            <div class="menu-card-info">
+              <div><h3>Cloud Nine Matcha</h3><p>Stone-ground matcha · soft vanilla · oat milk</p></div>
+              <span class="menu-price">₹7</span>
+            </div>
+            <span class="card-number">04</span>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-toast" role="img" aria-label="A freshly made sandwich on toasted bread"></div>
+            <div class="menu-card-info">
+              <div><h3>Market Morning Toast</h3><p>Thick-cut sourdough · whipped ricotta · seasonal fruit</p></div>
+              <span class="menu-price">₹9</span>
+            </div>
+            <span class="card-number">05</span>
+          </article>
+          <article class="menu-card">
+            <div class="menu-photo photo-cookie" role="img" aria-label="Freshly baked chocolate chip cookies"></div>
+            <div class="menu-card-info">
+              <div><h3>One More Cookie</h3><p>Brown butter · dark chocolate · flaky salt</p></div>
+              <span class="menu-price">₹4</span>
+            </div>
+            <span class="card-number">06</span>
+          </article>
+        </div>
+        <p class="menu-footnote">Good coffee has no rush. <a href="#visit">Drop by and see what’s fresh <span aria-hidden="true">→</span></a></p>
+      </section>
+
+      <section class="story-section" id="story" aria-labelledby="story-title">
+        <div class="story-photo">
+          <img
+            src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+            alt="Warm light falling across the inside of a neighborhood café"
+            loading="lazy"
+          />
+          <span class="photo-label">A GOOD PLACE TO BE.</span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> MORE THAN YOUR MORNING CUP</p>
+          <h2 id="story-title">A little corner<br />of <em>the good life.</em></h2>
+          <p>
+            We believe the best days are built from small things: your favorite mug, a familiar hello, the first sip
+            when it’s just right.
+          </p>
+          <p>
+            So we made a place for all of that. Come as you are, stay as long as you like. There’s always room at our table.
+          </p>
+          <a class="text-link story-link" href="#visit">Get to know us <span aria-hidden="true">↗</span></a>
+          <span class="story-doodle" aria-hidden="true">made with ♥</span>
+        </div>
+      </section>
+
+      <section class="promise-section section-pad" aria-labelledby="promise-title">
+        <div class="promise-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE LITTLE RITUALS PROMISE</p>
+            <h2 id="promise-title">A little good<br /><em>in every cup.</em></h2>
+          </div>
+          <p>We think the everyday deserves a bit of extra care. Here’s what goes into making this place feel like yours.</p>
+        </div>
+        <div class="promise-grid">
+          <article class="promise-card">
+            <span class="promise-icon" aria-hidden="true">✳</span>
+            <span class="promise-label">01 / SOURCED WITH CARE</span>
+            <h3>Good beans, good people.</h3>
+            <p>We work with thoughtful roasters and rotating farms, so every cup has a story worth slowing down for.</p>
+          </article>
+          <article class="promise-card">
+            <span class="promise-icon" aria-hidden="true">☼</span>
+            <span class="promise-label">02 / MADE HERE DAILY</span>
+            <h3>Fresh from our little kitchen.</h3>
+            <p>Pastries come out warm, the specials follow the season, and there’s always something new to try.</p>
+          </article>
+          <article class="promise-card">
+            <span class="promise-icon" aria-hidden="true">♡</span>
+            <span class="promise-label">03 / ROOM FOR EVERYONE</span>
+            <h3>Stay for one more.</h3>
+            <p>Meet a friend, bring a book, or take a quiet minute. Your favorite corner is waiting whenever you are.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="visit-section section-pad" id="visit" aria-labelledby="visit-title">
+        <div class="visit-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR TABLE IS WAITING</p>
+          <h2 id="visit-title">A good day<br />starts <em>right here.</em></h2>
+          <p>Find us tucked into the neighborhood. Follow the smell of something lovely.</p>
+          <a class="button button-light" href="https://maps.google.com/?q=Little+Rituals+Coffee+House%2C+14+Residency+Road%2C+Bengaluru%2C+Karnataka+560025%2C+India" target="_blank" rel="noreferrer">
+            Get directions <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="visit-details">
+          <div class="detail-block">
+            <span class="detail-label">COME FIND US</span>
+            <p>14 Residency Road, Ashok Nagar<br />Bengaluru, Karnataka 560025, India</p>
+          </div>
+          <div class="detail-block">
+            <span class="detail-label">WHEN WE’RE HERE</span>
+            <p>Mon–Fri &nbsp; 7am — 5pm<br />Sat–Sun &nbsp; 8am — 6pm</p>
+          </div>
+          <a class="email-link" href="mailto:hello@littlerituals.cafe">hello@littlerituals.cafe <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="visit-sparkle" aria-hidden="true">✳</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Little Rituals home">
+        <span class="brand-mark" aria-hidden="true">lr.</span>
+        <span class="brand-name">little rituals<span>COFFEE HOUSE</span></span>
+      </a>
+      <p>Take the long way. Stay for one more.</p>
+      <span class="copyright">© 2025 Little Rituals Coffee House</span>
+    </footer>
+  </body>
+</html>
